@@ -1,23 +1,23 @@
 {
   "source": "库街区《鸣潮》WIKI 共鸣者目录 API",
-  "updated_at": "2026-11-30T13:55:59.001977+00:00",
+  "updated_at": "2026-12-07T13:45:58.777468+00:00",
   "characters": [
     {
-      "id": "24397",
-      "name": "莉莉",
-      "image": "https://prod-alicdn-community.kurobbs.com/forum/925568129dd44f2e9d6da52ed9f3c53820261013.png",
+      "id": "22708",
+      "name": "秧秧·玄翎",
+      "image": "https://prod-alicdn-community.kurobbs.com/forum/98f36fc53c1348549477517828744cde20260625.png",
       "source": "https://wiki.kurobbs.com/mc/home"
     },
     {
-      "id": "20673",
-      "name": "西格莉卡",
-      "image": "https://prod-alicdn-community.kurobbs.com/forum/b372dc4cc3ca4b079f22eb6132d4e30f20260309.png",
+      "id": "22707",
+      "name": "穗穗",
+      "image": "https://prod-alicdn-community.kurobbs.com/forum/16b643b73fe0479ca47ba570ac812d5320260625.png",
       "source": "https://wiki.kurobbs.com/mc/home"
     },
     {
-      "id": "17824",
-      "name": "仇远",
-      "image": "https://prod-alicdn-community.kurobbs.com/forum/9b30e13fb66441f78944cd37b02e3d8120250910.png",
+      "id": "20984",
+      "name": "绯雪",
+      "image": "https://prod-alicdn-community.kurobbs.com/forum/e56693dc98c34f5ea0d39882609eb69e20260401.png",
       "source": "https://wiki.kurobbs.com/mc/home"
     },
     {
@@ -33,27 +33,9 @@
       "source": "https://wiki.kurobbs.com/mc/home"
     },
     {
-      "id": "15514",
-      "name": "布兰特",
-      "image": "https://prod-alicdn-community.kurobbs.com/forum/7817b24436284bf18848a3eca3535ac320261107.png",
-      "source": "https://wiki.kurobbs.com/mc/home"
-    },
-    {
-      "id": "15513",
-      "name": "洛可可",
-      "image": "https://prod-alicdn-community.kurobbs.com/forum/223abbd525d34a2ebabb042460e9184c20241125.png",
-      "source": "https://wiki.kurobbs.com/mc/home"
-    },
-    {
-      "id": "15515",
-      "name": "菲比",
-      "image": "https://prod-alicdn-community.kurobbs.com/forum/3cdcf320431a47098c8cf70ab52bdea220250110.png",
-      "source": "https://wiki.kurobbs.com/mc/home"
-    },
-    {
-      "id": "15093",
-      "name": "椿",
-      "image": "https://prod-alicdn-community.kurobbs.com/forum/574dd26f1d3e4518a59860d32dfd3f2620240912.png",
+      "id": "24397",
+      "name": "莉莉",
+      "image": "https://prod-alicdn-community.kurobbs.com/forum/925568129dd44f2e9d6da52ed9f3c53820261013.png",
       "source": "https://wiki.kurobbs.com/mc/home"
     },
     {
@@ -78,18 +60,6 @@
       "id": "23444",
       "name": "清宵",
       "image": "https://prod-alicdn-community.kurobbs.com/forum/389481e28b674e5d9894141179863e6f20260810.png",
-      "source": "https://wiki.kurobbs.com/mc/home"
-    },
-    {
-      "id": "22707",
-      "name": "穗穗",
-      "image": "https://prod-alicdn-community.kurobbs.com/forum/16b643b73fe0479ca47ba570ac812d5320260625.png",
-      "source": "https://wiki.kurobbs.com/mc/home"
-    },
-    {
-      "id": "22708",
-      "name": "秧秧·玄翎",
-      "image": "https://prod-alicdn-community.kurobbs.com/forum/98f36fc53c1348549477517828744cde20260625.png",
       "source": "https://wiki.kurobbs.com/mc/home"
     },
     {
@@ -129,9 +99,9 @@
       "source": "https://wiki.kurobbs.com/mc/home"
     },
     {
-      "id": "20984",
-      "name": "绯雪",
-      "image": "https://prod-alicdn-community.kurobbs.com/forum/e56693dc98c34f5ea0d39882609eb69e20260401.png",
+      "id": "20673",
+      "name": "西格莉卡",
+      "image": "https://prod-alicdn-community.kurobbs.com/forum/b372dc4cc3ca4b079f22eb6132d4e30f20260309.png",
       "source": "https://wiki.kurobbs.com/mc/home"
     },
     {
@@ -162,6 +132,12 @@
       "id": "18126",
       "name": "千咲",
       "image": "https://prod-alicdn-community.kurobbs.com/forum/d6521c51e1214dc4876cb95226d6de2f20251019.png",
+      "source": "https://wiki.kurobbs.com/mc/home"
+    },
+    {
+      "id": "17824",
+      "name": "仇远",
+      "image": "https://prod-alicdn-community.kurobbs.com/forum/9b30e13fb66441f78944cd37b02e3d8120250910.png",
       "source": "https://wiki.kurobbs.com/mc/home"
     },
     {
@@ -219,9 +195,33 @@
       "source": "https://wiki.kurobbs.com/mc/home"
     },
     {
+      "id": "15514",
+      "name": "布兰特",
+      "image": "https://prod-alicdn-community.kurobbs.com/forum/7817b24436284bf18848a3eca3535ac320261107.png",
+      "source": "https://wiki.kurobbs.com/mc/home"
+    },
+    {
+      "id": "15515",
+      "name": "菲比",
+      "image": "https://prod-alicdn-community.kurobbs.com/forum/3cdcf320431a47098c8cf70ab52bdea220250110.png",
+      "source": "https://wiki.kurobbs.com/mc/home"
+    },
+    {
+      "id": "15513",
+      "name": "洛可可",
+      "image": "https://prod-alicdn-community.kurobbs.com/forum/223abbd525d34a2ebabb042460e9184c20241125.png",
+      "source": "https://wiki.kurobbs.com/mc/home"
+    },
+    {
       "id": "15511",
       "name": "珂莱塔",
       "image": "https://prod-alicdn-community.kurobbs.com/forum/0a4ef56e74564a1f986e6743c14dc29320241124.png",
+      "source": "https://wiki.kurobbs.com/mc/home"
+    },
+    {
+      "id": "15093",
+      "name": "椿",
+      "image": "https://prod-alicdn-community.kurobbs.com/forum/574dd26f1d3e4518a59860d32dfd3f2620240912.png",
       "source": "https://wiki.kurobbs.com/mc/home"
     },
     {
