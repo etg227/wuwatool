@@ -1,29 +1,23 @@
 {
   "source": "库街区《鸣潮》WIKI 共鸣者目录 API",
-  "updated_at": "2026-12-21T10:49:46.043431+00:00",
+  "updated_at": "2026-12-28T11:48:49.401255+00:00",
   "characters": [
-    {
-      "id": "22708",
-      "name": "秧秧·玄翎",
-      "image": "https://prod-alicdn-community.kurobbs.com/forum/98f36fc53c1348549477517828744cde20260625.png",
-      "source": "https://wiki.kurobbs.com/mc/home"
-    },
-    {
-      "id": "22707",
-      "name": "穗穗",
-      "image": "https://prod-alicdn-community.kurobbs.com/forum/16b643b73fe0479ca47ba570ac812d5320260625.png",
-      "source": "https://wiki.kurobbs.com/mc/home"
-    },
-    {
-      "id": "20984",
-      "name": "绯雪",
-      "image": "https://prod-alicdn-community.kurobbs.com/forum/e56693dc98c34f5ea0d39882609eb69e20260401.png",
-      "source": "https://wiki.kurobbs.com/mc/home"
-    },
     {
       "id": "24679",
       "name": "安娜",
       "image": "https://prod-alicdn-community.kurobbs.com/forum/fa19c106897c4bf685ba85db340be39220261126.png",
+      "source": "https://wiki.kurobbs.com/mc/home"
+    },
+    {
+      "id": "22172",
+      "name": "露西",
+      "image": "https://prod-alicdn-community.kurobbs.com/forum/244760076f714546a0e79ecb75f8b5c920260608.png",
+      "source": "https://wiki.kurobbs.com/mc/home"
+    },
+    {
+      "id": "22171",
+      "name": "丽贝卡",
+      "image": "https://prod-alicdn-community.kurobbs.com/forum/b2b4eee99f294ee8b1296c09f7063e3e20260608.png",
       "source": "https://wiki.kurobbs.com/mc/home"
     },
     {
@@ -63,6 +57,18 @@
       "source": "https://wiki.kurobbs.com/mc/home"
     },
     {
+      "id": "22707",
+      "name": "穗穗",
+      "image": "https://prod-alicdn-community.kurobbs.com/forum/16b643b73fe0479ca47ba570ac812d5320260625.png",
+      "source": "https://wiki.kurobbs.com/mc/home"
+    },
+    {
+      "id": "22708",
+      "name": "秧秧·玄翎",
+      "image": "https://prod-alicdn-community.kurobbs.com/forum/98f36fc53c1348549477517828744cde20260625.png",
+      "source": "https://wiki.kurobbs.com/mc/home"
+    },
+    {
       "id": "22909",
       "name": "漂泊者-女-导电",
       "image": "https://prod-alicdn-community.kurobbs.com/forum/b406ac3876794ec6bbfe538fbe40ae4220240527.png",
@@ -75,18 +81,6 @@
       "source": "https://wiki.kurobbs.com/mc/home"
     },
     {
-      "id": "22172",
-      "name": "露西",
-      "image": "https://prod-alicdn-community.kurobbs.com/forum/244760076f714546a0e79ecb75f8b5c920260608.png",
-      "source": "https://wiki.kurobbs.com/mc/home"
-    },
-    {
-      "id": "22171",
-      "name": "丽贝卡",
-      "image": "https://prod-alicdn-community.kurobbs.com/forum/b2b4eee99f294ee8b1296c09f7063e3e20260608.png",
-      "source": "https://wiki.kurobbs.com/mc/home"
-    },
-    {
       "id": "22222",
       "name": "洛瑟菈",
       "image": "https://prod-alicdn-community.kurobbs.com/forum/02cc3035c22145f586b11efae12055f220260610.png",
@@ -96,6 +90,12 @@
       "id": "20985",
       "name": "达妮娅",
       "image": "https://prod-alicdn-community.kurobbs.com/forum/39ff294b77b24c60b4cad18771f8fec120260401.png",
+      "source": "https://wiki.kurobbs.com/mc/home"
+    },
+    {
+      "id": "20984",
+      "name": "绯雪",
+      "image": "https://prod-alicdn-community.kurobbs.com/forum/e56693dc98c34f5ea0d39882609eb69e20260401.png",
       "source": "https://wiki.kurobbs.com/mc/home"
     },
     {
